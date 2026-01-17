@@ -1,8 +1,8 @@
 {
   "name": "bappy-marketplace",
   "owner": {
-    "name": "Bappy Asif",
-    "email": "your.email@example.com"
+    "name": "Khalisur bappy",
+    "email": "bappybd40@gmail.com"
   },
   "metadata": {
     "description": "Frontend development skills for Claude Code",
@@ -12,7 +12,7 @@
     "name": "frontend-pattern-enforcer",
     "source": {
       "source": "url",
-      "url": "https://github.com/bappyasif/bappy-skills.git"
+      "url": "https://github.com/krbappy/skills.git"
     },
     "description": "Analyzes and enforces frontend design patterns in any project",
     "version": "1.0.0",

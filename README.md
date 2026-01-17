@@ -4,7 +4,7 @@ Frontend development skills for Claude Code.
 
 ## Add Marketplace
 ```bash
-/plugin marketplace add bappyasif/bappy-marketplace
+/plugin marketplace add krbappy/bappy-marketplace
 ```
 
 ## Install Skills
